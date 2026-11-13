@@ -17,6 +17,8 @@ h1{font-size:40px}p.lead{color:#a9b1d6;font-size:17px;margin:6px 0 28px}
 button.btn{border:0;cursor:pointer;font:inherit;font-weight:800}
 </style></head><body><div class="wrap">
 <div class="head"><img src="icons/icon-512.png" alt=""><div><h1>CREATORVERSE</h1></div></div>
+<div id="offline" hidden style="background:#3a2a10;border:1px solid #ffc93c;color:#ffe9a8;padding:14px 16px;border-radius:14px;margin:10px 0 18px;font-size:15px;line-height:1.5">
+  ⚠️ You opened this page as a <b>file</b>, so installing can't work from here.<br>Open the online page instead: <a style="color:#fff;font-weight:800" href="https://zhteodor-ops.github.io/zhteodor/download.html">zhteodor-ops.github.io/zhteodor/download.html</a></div>
 <p class="lead">Build 3D worlds, publish them and play games made by others — on your phone, tablet or computer.</p>
 <a class="play" href="index.html">▶ Play in the browser</a>
 <div class="grid">
@@ -37,7 +39,15 @@ button.btn{border:0;cursor:pointer;font:inherit;font-weight:800}
 <script>
   const ua = navigator.userAgent, id = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) ? 'ios' : /Android/.test(ua) ? 'android' : /Windows/.test(ua) ? 'windows' : /Mac/.test(ua) ? 'mac' : null;
   if (id) { const c = document.getElementById(id); c.classList.add('me'); c.parentNode.prepend(c); }
+  const online = /^https?:$/.test(location.protocol);
+  if (!online) document.getElementById('offline').hidden = false;
   let promptEv = null;
-  addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); promptEv = e; const b = document.getElementById('installBtn'); b.hidden = false; b.onclick = () => promptEv.prompt(); });
+  const btn = document.getElementById('installBtn');
+  addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); promptEv = e; btn.hidden = false; });
+  addEventListener('appinstalled', () => { btn.textContent = 'Installed ✓'; btn.disabled = true; });
+  btn.onclick = async () => {
+    if (promptEv) { promptEv.prompt(); const r = await promptEv.userChoice; if (r.outcome === 'accepted') btn.textContent = 'Installed ✓'; promptEv = null; }
+    else btn.insertAdjacentHTML('afterend', '<p class="note">Tap <b>⋮</b> at the top right of Chrome, then <b>Install app</b> or <b>Add to Home screen</b>.</p>');
+  };
   if ('serviceWorker' in navigator && location.hostname.endsWith('github.io')) navigator.serviceWorker.register('sw.js').catch(() => {});
 </script></body></html>
