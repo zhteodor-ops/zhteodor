@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "notes": "Chat moved up on phones, automatic updates",
+  "index": "index.html",
+  "apk": "downloads/CREATORVERSE.apk",
+  "shell": { "android": 2, "windows": 2, "mac": 2 }
+}
