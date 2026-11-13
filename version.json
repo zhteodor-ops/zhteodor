@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "notes": "Chat moved up on phones, automatic updates",
+  "version": 3,
+  "notes": "Play with friends: live multiplayer and invite codes",
   "index": "index.html",
   "apk": "downloads/CREATORVERSE.apk",
   "shell": { "android": 2, "windows": 2, "mac": 2 }
