@@ -1,6 +1,6 @@
 {
-  "version": 4,
-  "notes": "C-POWER currency and premium Shop",
+  "version": 5,
+  "notes": "Move account between phone and PC",
   "index": "index.html",
   "apk": "downloads/CREATORVERSE.apk",
   "shell": {
