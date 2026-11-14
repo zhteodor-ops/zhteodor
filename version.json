@@ -1,6 +1,6 @@
 {
-  "version": 5,
-  "notes": "Move account between phone and PC",
+  "version": 6,
+  "notes": "Published games are shared with everyone",
   "index": "index.html",
   "apk": "downloads/CREATORVERSE.apk",
   "shell": {
