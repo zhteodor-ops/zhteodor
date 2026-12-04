@@ -1,6 +1,6 @@
 {
-  "version": 7,
-  "notes": "Public and private servers",
+  "version": 8,
+  "notes": "C-POWER store",
   "index": "index.html",
   "apk": "downloads/CREATORVERSE.apk",
   "shell": {
