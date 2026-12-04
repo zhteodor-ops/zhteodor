@@ -1,6 +1,6 @@
 {
-  "version": 6,
-  "notes": "Published games are shared with everyone",
+  "version": 7,
+  "notes": "Public and private servers",
   "index": "index.html",
   "apk": "downloads/CREATORVERSE.apk",
   "shell": {
