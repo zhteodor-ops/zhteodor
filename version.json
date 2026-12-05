@@ -1,6 +1,6 @@
 {
-  "version": 8,
-  "notes": "C-POWER store",
+  "version": 9,
+  "notes": "Beta C-POWER store",
   "index": "index.html",
   "apk": "downloads/CREATORVERSE.apk",
   "shell": {
