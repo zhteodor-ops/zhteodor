@@ -1,6 +1,6 @@
 {
-  "version": 12,
-  "notes": "Find players and add friends in the apps",
+  "version": 13,
+  "notes": "Exclusive skins",
   "index": "index.html",
   "apk": "downloads/CREATORVERSE.apk",
   "shell": {
