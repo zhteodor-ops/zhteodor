@@ -1,6 +1,6 @@
 {
-  "version": 11,
-  "notes": "Scripts, new toolbox items, enterable houses",
+  "version": 12,
+  "notes": "Find players and add friends in the apps",
   "index": "index.html",
   "apk": "downloads/CREATORVERSE.apk",
   "shell": {
