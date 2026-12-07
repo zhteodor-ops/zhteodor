@@ -1,6 +1,6 @@
 {
-  "version": 16,
-  "notes": "New owner password",
+  "version": 17,
+  "notes": "Unlock owner tools button",
   "index": "index.html",
   "apk": "downloads/CREATORVERSE.apk",
   "shell": {
