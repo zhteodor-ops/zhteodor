@@ -1,6 +1,6 @@
 {
-  "version": 19,
-  "notes": "CreatorVerse avatar for the official account",
+  "version": 20,
+  "notes": "Game passes: sell perks in your games for C-POWER",
   "index": "index.html",
   "apk": "downloads/CREATORVERSE.apk",
   "shell": {
