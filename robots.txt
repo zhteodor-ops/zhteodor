@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zhteodor-ops.github.io/zhteodor/sitemap.xml

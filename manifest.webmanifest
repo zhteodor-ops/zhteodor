@@ -2,7 +2,7 @@
   "name": "CREATORVERSE",
   "short_name": "CreatorVerse",
   "description": "Build 3D worlds, publish them and play games made by others.",
-  "start_url": "./index.html", "scope": "./", "id": "creatorverse",
+  "start_url": "./play.html", "scope": "./", "id": "creatorverse",
   "display": "standalone",
   "background_color": "#0a0d1a",
   "theme_color": "#0a0d1a",

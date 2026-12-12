@@ -1,7 +1,7 @@
 {
   "version": 20,
   "notes": "Game passes: sell perks in your games for C-POWER",
-  "index": "index.html",
+  "index": "play.html",
   "apk": "downloads/CREATORVERSE.apk",
   "shell": {
     "android": 2,
