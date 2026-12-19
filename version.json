@@ -1,6 +1,6 @@
 {
-  "version": 20,
-  "notes": "Game passes: sell perks in your games for C-POWER",
+  "version": 21,
+  "notes": "F2 admin menu for admins and the owner",
   "index": "play.html",
   "apk": "downloads/CREATORVERSE.apk",
   "shell": {
