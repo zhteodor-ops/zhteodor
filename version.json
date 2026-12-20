@@ -1,6 +1,6 @@
 {
-  "version": 21,
-  "notes": "F2 admin menu for admins and the owner",
+  "version": 22,
+  "notes": "Admins can kick and ban players",
   "index": "play.html",
   "apk": "downloads/CREATORVERSE.apk",
   "shell": {
