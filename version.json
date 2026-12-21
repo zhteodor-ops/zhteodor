@@ -1,6 +1,6 @@
 {
-  "version": 22,
-  "notes": "Admins can kick and ban players",
+  "version": 23,
+  "notes": "Switch accounts: several accounts on one device",
   "index": "play.html",
   "apk": "downloads/CREATORVERSE.apk",
   "shell": {
