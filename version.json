@@ -1,6 +1,6 @@
 {
-  "version": 23,
-  "notes": "Switch accounts: several accounts on one device",
+  "version": 24,
+  "notes": "RIVALS! Guns, bots, storm, Lua scripts, My Items",
   "index": "play.html",
   "apk": "downloads/CREATORVERSE.apk",
   "shell": {
