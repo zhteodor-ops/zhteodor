@@ -1,11 +1,1 @@
-{
-  "version": 24,
-  "notes": "RIVALS! Guns, bots, storm, Lua scripts, My Items",
-  "index": "play.html",
-  "apk": "downloads/CREATORVERSE.apk",
-  "shell": {
-    "android": 2,
-    "windows": 3,
-    "mac": 3
-  }
-}
+{"version": 25, "notes": "Share button on games + invite friends: both get 100 C-POWER", "index": "play.html", "apk": "downloads/CREATORVERSE.apk", "shell": {"android": 2, "windows": 3, "mac": 3}}
