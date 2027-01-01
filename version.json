@@ -1,1 +1,1 @@
-{"version": 31, "notes": "Buy buttons now open Stripe checkout (test mode for now)", "index": "play.html", "apk": "downloads/CREATORVERSE.apk", "shell": {"android": 2, "windows": 3, "mac": 3}}
+{"version": 32, "notes": "Test payments removed \u2014 real buying opens when Stripe is live", "index": "play.html", "apk": "downloads/CREATORVERSE.apk", "shell": {"android": 2, "windows": 3, "mac": 3}}
