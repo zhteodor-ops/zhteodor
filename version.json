@@ -1,1 +1,1 @@
-{"version": 27, "notes": "\ud83d\udc8e Premium badge now sits right after the \u2714 checkmark everywhere (profile, chat, name tags, game cards)", "index": "play.html", "apk": "downloads/CREATORVERSE.apk", "shell": {"android": 2, "windows": 3, "mac": 3}}
+{"version": 28, "notes": "Small fix: Make C-POWER code window no longer shows the Amount box for normal packs", "index": "play.html", "apk": "downloads/CREATORVERSE.apk", "shell": {"android": 2, "windows": 3, "mac": 3}}
