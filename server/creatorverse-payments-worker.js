@@ -63,13 +63,19 @@ async function onStripe(req, env) {
       if (o.subscription) await env.CODES.put('s:' + o.subscription, pid);
       await addCode(env, pid, await pmCode(env, pid, 1), 'Premium 1 month');
     } else {
-      const cp = PACKS[o.amount_total];
+      // Price before tax, so "collect tax" and buying 2+ packs still work.
+      const paid = o.amount_subtotal ?? o.amount_total;
+      let cp = PACKS[paid];
+      if (!cp) { // e.g. 2 × €9.99
+        const unit = Object.keys(PACKS).map(Number).sort((x, y) => y - x).find((c) => paid % c === 0);
+        if (unit) cp = PACKS[unit] * (paid / unit);
+      }
       if (!cp || (o.currency || 'eur') !== 'eur') return new Response('unknown amount');
       await addCode(env, pid, await cpCode(env, pid, cp), cp + ' C-POWER');
     }
   } else if (ev.type === 'invoice.paid' && o.billing_reason === 'subscription_cycle') {
     const pid = await env.CODES.get('s:' + o.subscription);
-    if (validPid(pid) && o.amount_paid >= PREMIUM_CENTS) await addCode(env, pid, await pmCode(env, pid, 1), 'Premium renewal');
+    if (validPid(pid) && (o.subtotal ?? o.amount_paid) >= PREMIUM_CENTS) await addCode(env, pid, await pmCode(env, pid, 1), 'Premium renewal');
   }
   await env.CODES.put('e:' + ev.id, '1', { expirationTtl: 60 * 60 * 24 * 30 });
   return new Response('ok');
